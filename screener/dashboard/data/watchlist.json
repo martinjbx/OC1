@@ -1381,7 +1381,7 @@
       "date_added": "2026-05-10",
       "entry_price": 217.45,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -2568,7 +2568,7 @@
     "SPNT": {
       "date_added": "2026-05-19",
       "entry_price": 23.86,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -5835,7 +5835,7 @@
     "ESQ": {
       "date_added": "2026-07-30",
       "entry_price": 129.62,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -6141,7 +6141,7 @@
     "DRI": {
       "date_added": "2026-08-11",
       "entry_price": 218.9,
-      "rs_rating": 85,
+      "rs_rating": 75,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7275,7 +7275,7 @@
     "REPL": {
       "date_added": "2026-11-03",
       "entry_price": 19.49,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7511,9 +7511,9 @@
       "entry_price": 584.1,
       "rs_rating": 85,
       "criteria_passed": 8,
-      "exited": false,
-      "exit_date": null,
-      "exit_reason": null
+      "exited": true,
+      "exit_date": "2026-12-01",
+      "exit_reason": "MA50_CROSS_HIGH_VOL"
     },
     "AMGN": {
       "date_added": "2026-11-18",
@@ -7636,11 +7636,29 @@
       "date_added": "2026-11-28",
       "entry_price": 22.59,
       "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "GTN": {
+      "date_added": "2026-12-01",
+      "entry_price": 6.61,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "GMAB": {
+      "date_added": "2026-12-01",
+      "entry_price": 57.89,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
     }
   },
-  "last_updated": "2026-11-28T03:38:44.951412"
+  "last_updated": "2026-12-01T10:17:14.777540"
 }
