@@ -1,6 +1,23 @@
 {
-  "scan_date": "2026-12-01T10:14:23.656400",
+  "scan_date": "2026-12-02T17:07:35.169281",
   "total_scanned": 3761,
-  "signals_found": 0,
-  "signals": []
+  "signals_found": 2,
+  "signals": [
+    {
+      "ticker": "ANRO",
+      "price": 32.33000183105469,
+      "smma15": 27.560277979580675,
+      "smma29": 27.132383414903,
+      "rsi": 61.90866060248475,
+      "volume_surge": false
+    },
+    {
+      "ticker": "IRD",
+      "price": 4.610000133514404,
+      "smma15": 4.208916359865718,
+      "smma29": 4.206824848307356,
+      "rsi": 58.297833124257004,
+      "volume_surge": false
+    }
+  ]
 }

@@ -1893,7 +1893,7 @@
     "CBOE": {
       "date_added": "2026-05-11",
       "entry_price": 350.48,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -4962,7 +4962,7 @@
     "ARGX": {
       "date_added": "2026-06-30",
       "entry_price": 927.77,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -6834,7 +6834,7 @@
     "MGNI": {
       "date_added": "2026-09-17",
       "entry_price": 25.63,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7501,7 +7501,7 @@
       "date_added": "2026-11-18",
       "entry_price": 33.08,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7658,7 +7658,43 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "IRWD": {
+      "date_added": "2026-12-02",
+      "entry_price": 6.31,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "RAL": {
+      "date_added": "2026-12-02",
+      "entry_price": 73.58,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "ELAN": {
+      "date_added": "2026-12-02",
+      "entry_price": 26.93,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "HTHT": {
+      "date_added": "2026-12-02",
+      "entry_price": 52.87,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-01T10:17:14.777540"
+  "last_updated": "2026-12-02T17:10:31.366518"
 }
