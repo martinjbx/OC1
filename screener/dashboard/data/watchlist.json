@@ -66,8 +66,8 @@
     "DD": {
       "date_added": "2026-05-10",
       "entry_price": 49.53,
-      "rs_rating": 95,
-      "criteria_passed": 7,
+      "rs_rating": 85,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -5493,7 +5493,7 @@
     "EXPD": {
       "date_added": "2026-07-14",
       "entry_price": 178.22,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -5817,7 +5817,7 @@
     "LLYVK": {
       "date_added": "2026-07-30",
       "entry_price": 105.65,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": true,
       "exit_date": "2026-07-31",
@@ -7383,8 +7383,8 @@
     "COKE": {
       "date_added": "2026-11-11",
       "entry_price": 214.28,
-      "rs_rating": 85,
-      "criteria_passed": 8,
+      "rs_rating": 95,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7491,7 +7491,7 @@
     "BIIB": {
       "date_added": "2026-11-17",
       "entry_price": 251.65,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7626,8 +7626,8 @@
     "TAK": {
       "date_added": "2026-11-27",
       "entry_price": 23.01,
-      "rs_rating": 95,
-      "criteria_passed": 7,
+      "rs_rating": 85,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7681,7 +7681,7 @@
       "date_added": "2026-12-02",
       "entry_price": 26.93,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7694,7 +7694,34 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "ITT": {
+      "date_added": "2026-12-03",
+      "entry_price": 232.93,
+      "rs_rating": 75,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "NTSK": {
+      "date_added": "2026-12-03",
+      "entry_price": 37.03,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "CARL": {
+      "date_added": "2026-12-03",
+      "entry_price": 23.93,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-02T17:10:31.366518"
+  "last_updated": "2026-12-03T21:26:27.289490"
 }
