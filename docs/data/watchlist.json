@@ -7721,7 +7721,25 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "APG": {
+      "date_added": "2026-12-04",
+      "entry_price": 48.24,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "TNL": {
+      "date_added": "2026-12-04",
+      "entry_price": 81.96,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-03T21:26:27.289490"
+  "last_updated": "2026-12-04T10:56:56.796688"
 }
