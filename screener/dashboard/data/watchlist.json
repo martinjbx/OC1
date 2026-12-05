@@ -994,7 +994,7 @@
       "date_added": "2026-05-10",
       "entry_price": 7.84,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -5826,7 +5826,7 @@
     "LLYVA": {
       "date_added": "2026-07-30",
       "entry_price": 102.1,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7662,7 +7662,7 @@
     "IRWD": {
       "date_added": "2026-12-02",
       "entry_price": 6.31,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7716,7 +7716,7 @@
     "CARL": {
       "date_added": "2026-12-03",
       "entry_price": 23.93,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7739,7 +7739,34 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "SI": {
+      "date_added": "2026-12-05",
+      "entry_price": 26.55,
+      "rs_rating": 95,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "QLYS": {
+      "date_added": "2026-12-05",
+      "entry_price": 243.81,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "CCSI": {
+      "date_added": "2026-12-05",
+      "entry_price": 42.71,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-04T10:56:56.796688"
+  "last_updated": "2026-12-05T03:12:00.558027"
 }

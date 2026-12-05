@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-04T10:56:58.921398",
+  "last_update": "2026-12-05T03:12:02.545387",
   "structure": {
-    "signals": 5,
+    "signals": 6,
     "scanned": 3761
   },
   "minervini": {
-    "candidates_7_plus": 343,
-    "candidates_all_8": 121,
-    "sweet_spot_count": 85,
-    "scanned": 1931
+    "candidates_7_plus": 284,
+    "candidates_all_8": 100,
+    "sweet_spot_count": 68,
+    "scanned": 1577
   },
   "exits": {
     "strong": 0,
     "weak": 0,
     "climactic_sells": 0,
-    "partial_profits": 0,
-    "watchlist_size": 860
+    "partial_profits": 1,
+    "watchlist_size": 863
   }
 }
