@@ -1,42 +1,14 @@
 {
-  "check_date": "2026-12-05T03:12:00.565021",
-  "watchlist_size": 863,
-  "active_positions": 765,
+  "check_date": "2026-12-08T07:23:06.015881",
+  "watchlist_size": 866,
+  "active_positions": 768,
   "newly_added": 3,
   "strong_exits": [],
   "weak_exits": [],
-  "below_ma50_lingering": [
-    {
-      "ticker": "UNM",
-      "signal": "ALREADY_BELOW_MA50",
-      "current_price": 80.53,
-      "ma_50": 85.72,
-      "pct_vs_ma50": -6.05,
-      "below_ma50": true,
-      "just_crossed_under": false,
-      "vol_ratio": 0.74,
-      "vol_elevated": false,
-      "entry_price": 84.91,
-      "pnl_pct": -5.2,
-      "date_added": "2026-06-05"
-    }
-  ],
-  "holds": 1,
-  "errors": 763,
+  "below_ma50_lingering": [],
+  "holds": 0,
+  "errors": 768,
   "climactic_sells": [],
-  "partial_profits": [
-    {
-      "ticker": "ATEN",
-      "tp_signal": "PARTIAL_PROFIT",
-      "current_price": 35.21,
-      "ma_50": 28.0,
-      "pct_above_ma50": 25.74,
-      "climactic": false,
-      "wide_up_days": 1,
-      "gain_pct": 26.0,
-      "entry_price": 27.95,
-      "date_added": "2026-05-16"
-    }
-  ],
+  "partial_profits": [],
   "extended_watch": []
 }
