@@ -2524,7 +2524,7 @@
       "date_added": "2026-05-16",
       "entry_price": 27.95,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -3936,7 +3936,7 @@
     "DRH": {
       "date_added": "2026-06-15",
       "entry_price": 11.94,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -5997,7 +5997,7 @@
     "DGX": {
       "date_added": "2026-08-07",
       "entry_price": 238.5,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7104,7 +7104,7 @@
     "AMPL": {
       "date_added": "2026-10-13",
       "entry_price": 15.53,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7793,7 +7793,25 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "CMBT": {
+      "date_added": "2026-12-09",
+      "entry_price": 20.11,
+      "rs_rating": 95,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "BOX": {
+      "date_added": "2026-12-09",
+      "entry_price": 49.85,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-08T07:23:06.008397"
+  "last_updated": "2026-12-09T06:26:12.697290"
 }
