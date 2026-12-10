@@ -2379,7 +2379,7 @@
     "TS": {
       "date_added": "2026-05-14",
       "entry_price": 63.6,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -5360,9 +5360,9 @@
       "entry_price": 49.35,
       "rs_rating": 75,
       "criteria_passed": 8,
-      "exited": false,
-      "exit_date": null,
-      "exit_reason": null
+      "exited": true,
+      "exit_date": "2026-12-10",
+      "exit_reason": "MA50_CROSS_HIGH_VOL"
     },
     "SEPN": {
       "date_added": "2026-07-09",
@@ -5493,7 +5493,7 @@
     "EXPD": {
       "date_added": "2026-07-14",
       "entry_price": 178.22,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7811,7 +7811,25 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "MMM": {
+      "date_added": "2026-12-10",
+      "entry_price": 192.73,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "EVER": {
+      "date_added": "2026-12-10",
+      "entry_price": 29.59,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-09T06:26:12.697290"
+  "last_updated": "2026-12-10T10:04:04.766827"
 }
