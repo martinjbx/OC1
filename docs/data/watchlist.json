@@ -3936,7 +3936,7 @@
     "DRH": {
       "date_added": "2026-06-15",
       "entry_price": 11.94,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -5961,7 +5961,7 @@
     "SXT": {
       "date_added": "2026-08-05",
       "entry_price": 130.23,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7838,7 +7838,16 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "HAE": {
+      "date_added": "2026-12-12",
+      "entry_price": 125.48,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-11T11:15:09.436820"
+  "last_updated": "2026-12-12T11:36:43.455754"
 }
