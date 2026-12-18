@@ -1,18 +1,18 @@
 {
-  "scan_date": "2026-12-17T02:04:02.772328",
+  "scan_date": "2026-12-18T01:17:52.399699",
   "tickers": [
     {
       "display": "BTCUSD",
       "yf_ticker": "BTC-USD",
       "name": "Bitcoin",
       "status": "HOLD",
-      "price": 44876.8008,
-      "ma50": 62209.4887,
-      "ma200": 69272.8536,
+      "price": 45238.5703,
+      "ma50": 61471.1431,
+      "ma200": 69126.7067,
       "criteria_passed": 1,
       "rs_rating": 30,
-      "pct_from_high": -48.6,
-      "stock_return_1y": -37.5,
+      "pct_from_high": -48.2,
+      "stock_return_1y": -38.0,
       "score": 14
     },
     {
@@ -20,13 +20,13 @@
       "yf_ticker": "SOL-USD",
       "name": "Solana",
       "status": "HOLD",
-      "price": 55.11,
-      "ma50": 74.2069,
-      "ma200": 85.4796,
+      "price": 56.29,
+      "ma50": 73.2674,
+      "ma200": 85.3448,
       "criteria_passed": 1,
       "rs_rating": 30,
-      "pct_from_high": -55.8,
-      "stock_return_1y": -33.8,
+      "pct_from_high": -54.8,
+      "stock_return_1y": -33.6,
       "score": 14
     },
     {
@@ -34,13 +34,13 @@
       "yf_ticker": "ETH-USD",
       "name": "Ethereum",
       "status": "HOLD",
-      "price": 1389.12,
-      "ma50": 1799.2359,
-      "ma200": 2046.4696,
+      "price": 1449.17,
+      "ma50": 1780.4612,
+      "ma200": 2043.5423,
       "criteria_passed": 1,
       "rs_rating": 30,
-      "pct_from_high": -50.5,
-      "stock_return_1y": -36.5,
+      "pct_from_high": -48.3,
+      "stock_return_1y": -35.5,
       "score": 14
     },
     {
