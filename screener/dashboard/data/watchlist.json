@@ -1723,7 +1723,7 @@
       "date_added": "2026-05-11",
       "entry_price": 98.34,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -1975,7 +1975,7 @@
       "date_added": "2026-05-11",
       "entry_price": 24.31,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": true,
       "exit_date": "2026-08-05",
       "exit_reason": "MA50_CROSS_HIGH_VOL"
@@ -5700,7 +5700,7 @@
     "GM": {
       "date_added": "2026-07-27",
       "entry_price": 87.04,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -6717,7 +6717,7 @@
     "INFU": {
       "date_added": "2026-09-11",
       "entry_price": 12.15,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -6745,7 +6745,7 @@
       "date_added": "2026-09-15",
       "entry_price": 103.55,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -6825,7 +6825,7 @@
     "VRSN": {
       "date_added": "2026-09-17",
       "entry_price": 302.05,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7014,7 +7014,7 @@
     "HUM": {
       "date_added": "2026-10-07",
       "entry_price": 404.27,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7609,7 +7609,7 @@
       "date_added": "2026-11-26",
       "entry_price": 89.79,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7874,7 +7874,79 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "ZETA": {
+      "date_added": "2026-12-22",
+      "entry_price": 38.8,
+      "rs_rating": 95,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "PUBM": {
+      "date_added": "2026-12-22",
+      "entry_price": 24.53,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "ARQT": {
+      "date_added": "2026-12-22",
+      "entry_price": 34.01,
+      "rs_rating": 95,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "SUPN": {
+      "date_added": "2026-12-22",
+      "entry_price": 33.21,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "PLTR": {
+      "date_added": "2026-12-22",
+      "entry_price": 207.04,
+      "rs_rating": 95,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "RCEL": {
+      "date_added": "2026-12-22",
+      "entry_price": 19.0,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "NDSN": {
+      "date_added": "2026-12-22",
+      "entry_price": 328.12,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "BNED": {
+      "date_added": "2026-12-22",
+      "entry_price": 16.37,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-19T01:02:47.458881"
+  "last_updated": "2026-12-22T03:00:41.399104"
 }
