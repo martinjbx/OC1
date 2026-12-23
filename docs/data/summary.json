@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-22T03:00:43.527289",
+  "last_update": "2026-12-23T01:53:33.850571",
   "structure": {
     "signals": 0,
     "scanned": 3761
   },
   "minervini": {
-    "candidates_7_plus": 292,
-    "candidates_all_8": 124,
-    "sweet_spot_count": 87,
-    "scanned": 2036
+    "candidates_7_plus": 0,
+    "candidates_all_8": 0,
+    "sweet_spot_count": 0,
+    "scanned": 2121
   },
   "exits": {
     "strong": 0,

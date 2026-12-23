@@ -1,28 +1,13 @@
 {
-  "check_date": "2026-12-22T03:00:41.405617",
+  "check_date": "2026-12-23T01:53:33.398889",
   "watchlist_size": 883,
   "active_positions": 782,
-  "newly_added": 8,
+  "newly_added": 0,
   "strong_exits": [],
   "weak_exits": [],
-  "below_ma50_lingering": [
-    {
-      "ticker": "VMI",
-      "signal": "ALREADY_BELOW_MA50",
-      "current_price": 407.67,
-      "ma_50": 423.31,
-      "pct_vs_ma50": -3.7,
-      "below_ma50": true,
-      "just_crossed_under": false,
-      "vol_ratio": 0.76,
-      "vol_elevated": false,
-      "entry_price": 529.25,
-      "pnl_pct": -23.0,
-      "date_added": "2026-05-27"
-    }
-  ],
-  "holds": 3,
-  "errors": 778,
+  "below_ma50_lingering": [],
+  "holds": 6,
+  "errors": 776,
   "climactic_sells": [],
   "partial_profits": [],
   "extended_watch": []
