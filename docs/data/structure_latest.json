@@ -1,6 +1,23 @@
 {
-  "scan_date": "2026-12-25T01:54:13.099199",
+  "scan_date": "2026-12-26T01:56:20.088349",
   "total_scanned": 3761,
-  "signals_found": 0,
-  "signals": []
+  "signals_found": 2,
+  "signals": [
+    {
+      "ticker": "SOLV",
+      "price": 90.2300033569336,
+      "smma15": 87.07796953514273,
+      "smma29": 86.83346571246705,
+      "rsi": 58.036978055192456,
+      "volume_surge": false
+    },
+    {
+      "ticker": "IRT",
+      "price": 16.040000915527344,
+      "smma15": 15.13355785759827,
+      "smma29": 15.102759928428648,
+      "rsi": 66.984510392998,
+      "volume_surge": false
+    }
+  ]
 }

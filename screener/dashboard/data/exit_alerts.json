@@ -1,14 +1,42 @@
 {
-  "check_date": "2026-12-25T01:56:53.990386",
-  "watchlist_size": 883,
-  "active_positions": 782,
-  "newly_added": 0,
+  "check_date": "2026-12-26T01:59:23.666667",
+  "watchlist_size": 885,
+  "active_positions": 784,
+  "newly_added": 2,
   "strong_exits": [],
   "weak_exits": [],
-  "below_ma50_lingering": [],
-  "holds": 4,
-  "errors": 778,
+  "below_ma50_lingering": [
+    {
+      "ticker": "CVI",
+      "signal": "ALREADY_BELOW_MA50",
+      "current_price": 25.74,
+      "ma_50": 39.37,
+      "pct_vs_ma50": -34.63,
+      "below_ma50": true,
+      "just_crossed_under": false,
+      "vol_ratio": 0.25,
+      "vol_elevated": false,
+      "entry_price": 42.87,
+      "pnl_pct": -40.0,
+      "date_added": "2026-09-01"
+    }
+  ],
+  "holds": 1,
+  "errors": 782,
   "climactic_sells": [],
-  "partial_profits": [],
+  "partial_profits": [
+    {
+      "ticker": "FTDR",
+      "tp_signal": "TARGET_HIT",
+      "current_price": 88.98,
+      "ma_50": 90.5,
+      "pct_above_ma50": -1.68,
+      "climactic": false,
+      "wide_up_days": 0,
+      "gain_pct": 24.3,
+      "entry_price": 71.56,
+      "date_added": "2026-06-18"
+    }
+  ],
   "extended_watch": []
 }

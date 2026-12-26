@@ -1894,7 +1894,7 @@
       "date_added": "2026-05-11",
       "entry_price": 350.48,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -2568,7 +2568,7 @@
     "SPNT": {
       "date_added": "2026-05-19",
       "entry_price": 23.86,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -3235,7 +3235,7 @@
       "date_added": "2026-05-30",
       "entry_price": 42.19,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -5529,7 +5529,7 @@
     "EPR": {
       "date_added": "2026-07-16",
       "entry_price": 62.26,
-      "rs_rating": 75,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": true,
       "exit_date": "2026-09-07",
@@ -7645,7 +7645,7 @@
       "date_added": "2026-12-01",
       "entry_price": 6.61,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7707,7 +7707,7 @@
     "NTSK": {
       "date_added": "2026-12-03",
       "entry_price": 37.03,
-      "rs_rating": 85,
+      "rs_rating": 95,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7946,7 +7946,25 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "BATRK": {
+      "date_added": "2026-12-26",
+      "entry_price": 59.44,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "TLN": {
+      "date_added": "2026-12-26",
+      "entry_price": 439.32,
+      "rs_rating": 95,
+      "criteria_passed": 7,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-25T01:56:53.982839"
+  "last_updated": "2026-12-26T01:59:23.660879"
 }

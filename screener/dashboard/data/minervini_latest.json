@@ -1,9 +1,510 @@
 {
-  "scan_date": "2026-12-25T01:56:49.113267",
+  "scan_date": "2026-12-26T01:59:11.985843",
   "total_attempted": 3761,
-  "total_scanned": 1964,
-  "candidates_7_plus": 0,
-  "candidates_all_8": 0,
-  "sweet_spot_count": 0,
-  "top_candidates": []
+  "total_scanned": 1935,
+  "candidates_7_plus": 289,
+  "candidates_all_8": 125,
+  "sweet_spot_count": 105,
+  "top_candidates": [
+    {
+      "ticker": "WELL",
+      "price": 266.81,
+      "pct_from_high": -0.0,
+      "rs_rating": 95,
+      "stock_return_1y": 117.9,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 94
+    },
+    {
+      "ticker": "AHR",
+      "price": 66.31,
+      "pct_from_high": -0.0,
+      "rs_rating": 95,
+      "stock_return_1y": 143.6,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 95
+    },
+    {
+      "ticker": "LLYVA",
+      "price": 114.25,
+      "pct_from_high": 0.0,
+      "rs_rating": 85,
+      "stock_return_1y": 68.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 88
+    },
+    {
+      "ticker": "LLYVK",
+      "price": 116.64,
+      "pct_from_high": -0.1,
+      "rs_rating": 85,
+      "stock_return_1y": 68.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 88
+    },
+    {
+      "ticker": "SBRA",
+      "price": 22.65,
+      "pct_from_high": -0.1,
+      "rs_rating": 75,
+      "stock_return_1y": 50.3,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 84
+    },
+    {
+      "ticker": "RBRK",
+      "price": 142.82,
+      "pct_from_high": -0.3,
+      "rs_rating": 95,
+      "stock_return_1y": 108.9,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 94
+    },
+    {
+      "ticker": "BATRK",
+      "price": 59.44,
+      "pct_from_high": -0.3,
+      "rs_rating": 85,
+      "stock_return_1y": 56.3,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 87
+    },
+    {
+      "ticker": "VRSN",
+      "price": 342.37,
+      "pct_from_high": -0.4,
+      "rs_rating": 85,
+      "stock_return_1y": 72.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 88
+    },
+    {
+      "ticker": "PUBM",
+      "price": 24.85,
+      "pct_from_high": -0.5,
+      "rs_rating": 85,
+      "stock_return_1y": 61.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 88
+    },
+    {
+      "ticker": "BATRA",
+      "price": 63.7,
+      "pct_from_high": -0.5,
+      "rs_rating": 85,
+      "stock_return_1y": 57.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 87
+    },
+    {
+      "ticker": "CSCO",
+      "price": 133.23,
+      "pct_from_high": -0.6,
+      "rs_rating": 95,
+      "stock_return_1y": 132.1,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 89
+    },
+    {
+      "ticker": "ANET",
+      "price": 234.54,
+      "pct_from_high": -0.7,
+      "rs_rating": 95,
+      "stock_return_1y": 104.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "SUPN",
+      "price": 33.99,
+      "pct_from_high": -0.7,
+      "rs_rating": 95,
+      "stock_return_1y": 255.6,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 93
+    },
+    {
+      "ticker": "ITT",
+      "price": 231.73,
+      "pct_from_high": -0.7,
+      "rs_rating": 85,
+      "stock_return_1y": 63.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 87
+    },
+    {
+      "ticker": "GKOS",
+      "price": 279.22,
+      "pct_from_high": -0.8,
+      "rs_rating": 95,
+      "stock_return_1y": 82.9,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 92
+    },
+    {
+      "ticker": "CPA",
+      "price": 160.29,
+      "pct_from_high": -1.0,
+      "rs_rating": 95,
+      "stock_return_1y": 103.9,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "ONC",
+      "price": 452.53,
+      "pct_from_high": -1.2,
+      "rs_rating": 95,
+      "stock_return_1y": 145.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 95
+    },
+    {
+      "ticker": "CMBT",
+      "price": 20.54,
+      "pct_from_high": -1.2,
+      "rs_rating": 95,
+      "stock_return_1y": 133.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 94
+    },
+    {
+      "ticker": "ZIM",
+      "price": 33.33,
+      "pct_from_high": -1.4,
+      "rs_rating": 95,
+      "stock_return_1y": 115.7,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "CHEF",
+      "price": 118.49,
+      "pct_from_high": -1.6,
+      "rs_rating": 95,
+      "stock_return_1y": 143.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 94
+    },
+    {
+      "ticker": "CRCT",
+      "price": 10.6,
+      "pct_from_high": -1.7,
+      "rs_rating": 95,
+      "stock_return_1y": 119.7,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "NTSK",
+      "price": 40.01,
+      "pct_from_high": -1.8,
+      "rs_rating": 95,
+      "stock_return_1y": 77.9,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 91
+    },
+    {
+      "ticker": "VRDN",
+      "price": 40.7,
+      "pct_from_high": -1.8,
+      "rs_rating": 95,
+      "stock_return_1y": 105.2,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 87
+    },
+    {
+      "ticker": "PANL",
+      "price": 9.38,
+      "pct_from_high": -1.9,
+      "rs_rating": 95,
+      "stock_return_1y": 108.1,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "MGNI",
+      "price": 33.27,
+      "pct_from_high": -1.9,
+      "rs_rating": 95,
+      "stock_return_1y": 100.1,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 92
+    },
+    {
+      "ticker": "LH",
+      "price": 381.27,
+      "pct_from_high": -1.9,
+      "rs_rating": 85,
+      "stock_return_1y": 68.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 87
+    },
+    {
+      "ticker": "BIIB",
+      "price": 304.43,
+      "pct_from_high": -2.1,
+      "rs_rating": 95,
+      "stock_return_1y": 103.1,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 92
+    },
+    {
+      "ticker": "PLTR",
+      "price": 208.16,
+      "pct_from_high": -2.2,
+      "rs_rating": 95,
+      "stock_return_1y": 153.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 95
+    },
+    {
+      "ticker": "ARMK",
+      "price": 60.92,
+      "pct_from_high": -2.3,
+      "rs_rating": 85,
+      "stock_return_1y": 65.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 87
+    },
+    {
+      "ticker": "MCK",
+      "price": 1092.86,
+      "pct_from_high": -2.5,
+      "rs_rating": 95,
+      "stock_return_1y": 90.5,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 91
+    },
+    {
+      "ticker": "CAH",
+      "price": 278.85,
+      "pct_from_high": -2.6,
+      "rs_rating": 95,
+      "stock_return_1y": 139.5,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 94
+    },
+    {
+      "ticker": "TLN",
+      "price": 439.32,
+      "pct_from_high": -2.7,
+      "rs_rating": 95,
+      "stock_return_1y": 112.9,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 87
+    },
+    {
+      "ticker": "EXPD",
+      "price": 202.91,
+      "pct_from_high": -3.1,
+      "rs_rating": 95,
+      "stock_return_1y": 86.3,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 91
+    },
+    {
+      "ticker": "ARQT",
+      "price": 33.67,
+      "pct_from_high": -3.2,
+      "rs_rating": 95,
+      "stock_return_1y": 125.5,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "MO",
+      "price": 77.42,
+      "pct_from_high": -3.6,
+      "rs_rating": 85,
+      "stock_return_1y": 65.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 86
+    },
+    {
+      "ticker": "BNED",
+      "price": 16.68,
+      "pct_from_high": -3.6,
+      "rs_rating": 85,
+      "stock_return_1y": 62.3,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 86
+    },
+    {
+      "ticker": "GTN",
+      "price": 7.89,
+      "pct_from_high": -3.7,
+      "rs_rating": 95,
+      "stock_return_1y": 189.0,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 95
+    },
+    {
+      "ticker": "LILA",
+      "price": 10.66,
+      "pct_from_high": -3.7,
+      "rs_rating": 95,
+      "stock_return_1y": 144.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 93
+    },
+    {
+      "ticker": "SND",
+      "price": 5.64,
+      "pct_from_high": -3.7,
+      "rs_rating": 95,
+      "stock_return_1y": 194.8,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 91
+    },
+    {
+      "ticker": "EXTR",
+      "price": 32.99,
+      "pct_from_high": -3.8,
+      "rs_rating": 95,
+      "stock_return_1y": 87.3,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 85
+    },
+    {
+      "ticker": "RSKD",
+      "price": 10.74,
+      "pct_from_high": -3.9,
+      "rs_rating": 95,
+      "stock_return_1y": 122.4,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 92
+    },
+    {
+      "ticker": "INFU",
+      "price": 14.89,
+      "pct_from_high": -3.9,
+      "rs_rating": 95,
+      "stock_return_1y": 82.5,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 90
+    },
+    {
+      "ticker": "NDSN",
+      "price": 326.45,
+      "pct_from_high": -3.9,
+      "rs_rating": 85,
+      "stock_return_1y": 57.7,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 85
+    },
+    {
+      "ticker": "EPR",
+      "price": 60.78,
+      "pct_from_high": -4.0,
+      "rs_rating": 85,
+      "stock_return_1y": 57.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 85
+    },
+    {
+      "ticker": "SPNT",
+      "price": 26.41,
+      "pct_from_high": -4.1,
+      "rs_rating": 95,
+      "stock_return_1y": 87.3,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 90
+    },
+    {
+      "ticker": "LIVN",
+      "price": 96.04,
+      "pct_from_high": -4.3,
+      "rs_rating": 95,
+      "stock_return_1y": 104.1,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 91
+    },
+    {
+      "ticker": "ALKS",
+      "price": 66.95,
+      "pct_from_high": -4.3,
+      "rs_rating": 95,
+      "stock_return_1y": 124.6,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 92
+    },
+    {
+      "ticker": "CARL",
+      "price": 26.56,
+      "pct_from_high": -4.6,
+      "rs_rating": 95,
+      "stock_return_1y": 83.2,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 90
+    },
+    {
+      "ticker": "CBOE",
+      "price": 373.37,
+      "pct_from_high": -4.6,
+      "rs_rating": 95,
+      "stock_return_1y": 92.9,
+      "criteria_passed": 7,
+      "all_criteria_met": false,
+      "composite": 85
+    },
+    {
+      "ticker": "ARGX",
+      "price": 1157.28,
+      "pct_from_high": -4.8,
+      "rs_rating": 95,
+      "stock_return_1y": 83.1,
+      "criteria_passed": 8,
+      "all_criteria_met": true,
+      "composite": 90
+    }
+  ]
 }
