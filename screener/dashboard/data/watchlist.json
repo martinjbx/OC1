@@ -2335,7 +2335,7 @@
       "date_added": "2026-05-14",
       "entry_price": 117.69,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -2379,8 +2379,8 @@
     "TS": {
       "date_added": "2026-05-14",
       "entry_price": 63.6,
-      "rs_rating": 85,
-      "criteria_passed": 8,
+      "rs_rating": 95,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7384,7 +7384,7 @@
       "date_added": "2026-11-11",
       "entry_price": 214.28,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": true,
       "exit_date": "2026-12-11",
       "exit_reason": "MA50_CROSS_HIGH_VOL"
@@ -7869,7 +7869,7 @@
     "BATRA": {
       "date_added": "2026-12-15",
       "entry_price": 62.2,
-      "rs_rating": 85,
+      "rs_rating": 75,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7950,7 +7950,7 @@
     "BATRK": {
       "date_added": "2026-12-26",
       "entry_price": 59.44,
-      "rs_rating": 85,
+      "rs_rating": 75,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7964,7 +7964,25 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "ADT": {
+      "date_added": "2026-12-29",
+      "entry_price": 9.97,
+      "rs_rating": 75,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "S": {
+      "date_added": "2026-12-29",
+      "entry_price": 34.83,
+      "rs_rating": 75,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2026-12-26T01:59:23.660879"
+  "last_updated": "2026-12-29T04:17:40.783493"
 }
