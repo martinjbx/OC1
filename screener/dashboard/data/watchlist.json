@@ -1957,7 +1957,7 @@
       "date_added": "2026-05-11",
       "entry_price": 358.3,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -1975,7 +1975,7 @@
       "date_added": "2026-05-11",
       "entry_price": 24.31,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": true,
       "exit_date": "2026-08-05",
       "exit_reason": "MA50_CROSS_HIGH_VOL"
@@ -2272,7 +2272,7 @@
       "date_added": "2026-05-13",
       "entry_price": 16.47,
       "rs_rating": 95,
-      "criteria_passed": 8,
+      "criteria_passed": 7,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -2524,7 +2524,7 @@
       "date_added": "2026-05-16",
       "entry_price": 27.95,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7086,7 +7086,7 @@
     "ABBV": {
       "date_added": "2026-10-13",
       "entry_price": 281.12,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7770,7 +7770,7 @@
     "CACI": {
       "date_added": "2026-12-08",
       "entry_price": 719.04,
-      "rs_rating": 95,
+      "rs_rating": 85,
       "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
@@ -7906,7 +7906,7 @@
       "date_added": "2026-12-22",
       "entry_price": 33.21,
       "rs_rating": 95,
-      "criteria_passed": 7,
+      "criteria_passed": 8,
       "exited": false,
       "exit_date": null,
       "exit_reason": null
@@ -7982,7 +7982,34 @@
       "exited": false,
       "exit_date": null,
       "exit_reason": null
+    },
+    "OSPN": {
+      "date_added": "2027-01-02",
+      "entry_price": 29.18,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "TENB": {
+      "date_added": "2027-01-02",
+      "entry_price": 61.83,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    "SIRI": {
+      "date_added": "2027-01-02",
+      "entry_price": 33.1,
+      "rs_rating": 85,
+      "criteria_passed": 8,
+      "exited": false,
+      "exit_date": null,
+      "exit_reason": null
     }
   },
-  "last_updated": "2027-01-01T02:15:55.624760"
+  "last_updated": "2027-01-02T02:27:57.908727"
 }
